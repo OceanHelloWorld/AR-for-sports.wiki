@@ -7,3 +7,7 @@
 
 ## Vision
 User will be able to use our app paired with Google Cardboard to aid in pool play. When in view of the cue ball, target ball, and target pocket, the user will use app to get an idea of the optimal shot. Because one's visibility and visual acuity may be slightly decreased with the Cardboard on, the user will not use the Cardboard when taking the shot.
+
+## Android Development Notes and Tips
+* All text used in the app should not be hardcoded, rather, they should be made a `resource` and placed in the `strings.xml` file in the `app/res/values` directory. Then text is referenced as `@string/variable_name`. (One reason for this is so that your app can be more easily translated to another language)
+
