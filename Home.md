@@ -10,4 +10,13 @@ User will be able to use our app paired with Google Cardboard to aid in pool pla
 
 ## Android Development Notes and Tips
 * All text used in the app should not be hardcoded, rather, they should be made a `resource` and placed in the `strings.xml` file in the `app/res/values` directory. Then text is referenced as `@string/variable_name`. (One reason for this is so that your app can be more easily translated to another language)
+* Below is a graph showing the states of an Android app activity. Useful for debugging, i.e.
+```
+    @Override
+    protected void onStart() {
+        super.onStart();
+        Log.i(TAG, "onStart");
+    }
+```
+![](https://thenewboston.com/images/forum/upload/2014-12-19/5a00eeefae97a8d127f621fdc5ad2ff7.png)
 
