@@ -1,5 +1,8 @@
 # AR-for-sports
 
+## Definition
+Augmented Reality (AR) is the concept of superimposing digital content (such as online information and graphics) on top of a view of the real world as seen through the viewfinder of a camera. Our vision-based AR platform uses complex computer vision algorithms, tightly aligns computer graphics, and includes robust tracking and image detection.
+
 ## Priorities
 * Develop familiarity with Android app development
 * Explore Google Cardboard compatibility and development
